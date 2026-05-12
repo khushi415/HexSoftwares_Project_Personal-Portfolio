@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    header h1{
+      margin-bottom:10px;
+      font-size:36px;
+    }
+
+    nav{
+      background:#444;
+      padding:10px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:yellow;
+    }
+
+    section{
+      width:80%;
+      margin:20px auto;
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2{
+      margin-bottom:15px;
+      color:#222;
+      border-bottom:2px solid #444;
+      display:inline-block;
+      padding-bottom:5px;
+    }
+
+    ul{
+      margin-left:20px;
+    }
+
+    .skills li{
+      margin:8px 0;
+    }
+
+    .experience-box{
+      background:#f9f9f9;
+      padding:15px;
+      margin-top:10px;
+      border-left:5px solid #444;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:20px;
+    }
+
+    @media(max-width:768px){
+      section{
+        width:95%;
+      }
+
+      header h1{
+        font-size:28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>KHUSHI GUPTA</h1>
+    <p>Web Developer | Designer | Freelancer</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#bio">Bio</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Bio Section -->
+  <section id="bio">
+    <h2>About Me</h2>
+    <p>
+      Hello! I am a passionate web developer with knowledge of HTML,
+      CSS, JavaScript, and modern web technologies. I enjoy creating
+      responsive and user-friendly websites.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>Bootstrap</li>
+      <li>Node.js</li>
+    </ul>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="experience-box">
+      <h3>Frontend Developer Intern</h3>
+      <p><strong>Company:</strong> HexSolution</p>
+      <p><strong>Duration:</strong> 6 Months</p>
+      <p>
+        Worked on responsive website design and improved UI/UX for clients.
+      </p>
+    </div>
+
+    <div class="experience-box">
+      <h3>Freelance Web Designer</h3>
+      <p><strong>Duration:</strong> 1 Year</p>
+      <p>
+        Designed portfolio and business websites for local clients.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Information</h2>
+    <p><strong>Email:</strong> khushi21@gmail.com</p>
+    <p><strong>Phone:</strong> +918126XXXXXX</p>
+    <p><strong>Location:</strong> Meerut, India</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 KHUSHI GUPTA | Personal Portfolio</p>
+  </footer>
+
+</body>
+</html>
